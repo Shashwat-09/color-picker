@@ -6,3 +6,7 @@ Hold something up to the screen and get its color code. The site is one file, `i
 - **MacBooks with True Tone:** the page shows the command for [nocamera](https://github.com/os6/nocamera) by Cody Collier (MIT), which reads the light sensor with the camera off. Browsers can't reach that sensor.
 
 The camera only works over `https`, on `localhost`, or when the file is opened directly.
+
+## License
+
+[MIT](LICENSE)
